@@ -6,7 +6,7 @@
 <title>Hakim Ahamziou · Consultant Data & BI, Formateur Excel & IA</title>
 <meta name="description" content="Consultant Data & BI et formateur Excel. Audit et optimisation de process data : Excel, Power Query, Power BI, automatisations et IA pour L'Oréal, LVMH, Cartier, Sanofi, BNP Paribas, Forvia, Elsan et des PME.">
 <meta property="og:title" content="Hakim Ahamziou · Consultant Data & BI, Formateur Excel & IA">
-<meta property="og:description" content="J'optimise vos process data, de l'audit à la formation. 15+ clients, 150+ élèves formés.">
+<meta property="og:description" content="Je transforme vos fichiers Excel en outils et applications fiables, de l'audit à la formation. 15+ clients, 150+ élèves formés.">
 <meta property="og:image" content="https://hakimahamziou.github.io/portfolio/assets/og.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#185C37">
@@ -506,6 +506,24 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
 .d-ic.duo img{width:22px;height:22px}
 @media (max-width:420px){.ph-legend{grid-template-columns:1fr 1fr}}
 
+
+/* outils & applications */
+.flow{display:flex;align-items:stretch;justify-content:space-between;gap:10px;padding:20px 24px;margin-bottom:16px}
+.fl-st{flex:1;display:flex;flex-direction:column}
+.fl-st b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#22804F,#185C37);color:#fff;font-size:13px;margin-bottom:6px}
+.fl-st:last-child b{background:linear-gradient(180deg,#FFDB4D,#F2C811);color:var(--navy)}
+.fl-st span{font-weight:800;color:var(--navy)}
+.fl-st small{color:var(--muted);font-size:13px;line-height:1.35}
+.flow>i{font-style:normal;color:var(--green-2);font-weight:900;font-size:20px;align-self:center}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ap{padding:20px;display:flex;flex-direction:column}
+.ap-tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:rgba(34,128,79,.1);padding:3px 10px;border-radius:999px}
+.ap h3{font-size:18px;color:var(--navy);font-weight:900;letter-spacing:-.02em;margin:10px 0 6px}
+.ap p{font-size:14px;color:var(--muted);line-height:1.45}
+.ap .ap-res{color:var(--navy);font-weight:800;font-size:13.5px;margin-top:8px}
+.ap .tools{margin-top:auto;padding-top:14px}
+@media (max-width:1000px){.apps{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.apps{grid-template-columns:1fr}.flow{flex-direction:column}.flow>i{transform:rotate(90deg);align-self:flex-start;margin-left:6px}}
 </style>
 </head>
 <body>
@@ -529,14 +547,14 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
     <div class="glass hero-card rv">
       <div class="hero-txt">
         <div class="who"><span class="tag"><i></i>Disponible · Paris / IDF et à distance</span></div>
-        <p class="name">Hakim Ahamziou <span>Consultant Data & BI · Formateur Excel</span></p>
+        <p class="name">Hakim Ahamziou <span>Consultant Data & BI · Créateur d'outils et d'applications</span></p>
         <h1>De vos données brutes<br><em>à un pilotage fiable.</em></h1>
         <p class="pitch">J'optimise vos process data, de l'audit à la formation.</p>
         <div class="creds"><span class="cred"><img src="assets/schools/efrei.svg" alt="EFREI"><span>Master Data & IA</span></span><span class="cred"><img src="assets/schools/inseec.png" alt="INSEEC"><span>Master Finance</span></span></div>
         <div class="doors">
           <a class="door door-data" href="#missions" data-space="data">
             <span class="d-ic duo"><img src="assets/tools/excel.svg" alt=""><img src="assets/tools/powerbi.svg" alt=""></span>
-            <span class="d-tx"><b>Freelance Data & BI</b><small>Missions, offres, avis</small></span><i>→</i>
+            <span class="d-tx"><b>Freelance Data & BI</b><small>Missions, outils, applications</small></span><i>→</i>
           </a>
           <a class="door door-form" href="#formation" data-space="formation">
             <span class="d-ic"><img src="assets/tools/excel.svg" alt=""></span>
@@ -564,6 +582,7 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
       <p class="kicker">Freelance Data & BI</p>
       <div class="pills" role="tablist" aria-label="Freelance Data & BI">
         <button role="tab" data-tab="missions" aria-selected="true">Mes missions</button>
+        <button role="tab" data-tab="outils" aria-selected="false">Outils & applications</button>
         <button role="tab" data-tab="offres" aria-selected="false">Ce que je fais pour vous</button>
       </div>
     </div>
@@ -836,6 +855,34 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
           <div><span class="s-k">Grande École · 2021 – 2023</span><h3>Master Finance d'entreprise</h3><p>INSEEC</p></div>
         </div>
       </div>
+      <div class="next-wrap"><button class="next" data-tab="outils">Mes outils & applications →</button></div>
+    </div>
+
+    <div class="panel" id="p-outils" role="tabpanel" hidden>
+      <h2 class="rv">Les outils et applications <em>que j'ai créés</em></h2>
+      <div class="flow glass rv" aria-label="De plusieurs fichiers Excel à un rendu propre">
+        <div class="fl-st"><b>1</b><span>Vos fichiers</span><small>Excel, CSV, exports, SharePoint, tels quels</small></div><i>→</i>
+        <div class="fl-st"><b>2</b><span>Consolidation</span><small>Une base unique, rafraîchie en un clic</small></div><i>→</i>
+        <div class="fl-st"><b>3</b><span>Contrôles</span><small>Règles métier, doublons, alertes</small></div><i>→</i>
+        <div class="fl-st"><b>4</b><span>Rendu</span><small>Excel mis en forme, dashboard, PowerPoint, appli</small></div>
+      </div>
+      <div class="apps">
+        <div class="ap glass rv"><span class="ap-tag">Chaîne de consolidation</span><h3>L'Oréal Travel Retail</h3><p>Des fichiers et listes SharePoint réunis dans une table maître, des vues par équipe et un tableau d'alertes, puis un catalogue et des One-Pagers générés automatiquement.</p><p class="ap-res">Process de lancement 2× plus rapides</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/sharepoint.svg" alt="" loading="lazy">SharePoint</span><span class="tool"><img src="assets/tools/powerautomate.svg" alt="" loading="lazy">Power Automate</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Outil d'aide à la décision</span><h3>L'Oréal Dermatologie</h3><p>Plusieurs sources financières et commerciales consolidées pour choisir les produits vendus en pharmacie, avec des règles de sélection claires.</p><p class="ap-res">≈ +10 % de marge prévisionnelle</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Pivot</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Consolidation budgétaire</span><h3>Cartier</h3><p>Des fichiers budget refondus et consolidés sur plusieurs années, avec un reporting PowerPoint produit automatiquement.</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span><span class="tool"><img src="assets/tools/sharepoint.svg" alt="" loading="lazy">SharePoint</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Outil de pilotage</span><h3>Elsan</h3><p>Des fichiers de suivi fusionnés en une base commune, des jalons calculés et un Gantt dynamique qui se met à jour seul.</p><p class="ap-res">Livré en 11 jours</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/vba.svg" alt="" loading="lazy">VBA</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Pipeline vers dashboard</span><h3>Forvia</h3><p>Les fichiers Excel des acheteurs consolidés dans un modèle de données, restitués dans un dashboard Power BI interactif.</p><p class="ap-res">Analyse 2× plus rapide</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/powerbi.svg" alt="" loading="lazy">Power BI</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Outil de suivi</span><h3>LVMH</h3><p>Un outil de suivi des produits et des visuels de chaque campagne publicitaire, pensé avec les équipes métiers.</p><div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Application</span><h3>LDC · mon produit</h3><p>Une application de gestion complète pour TPE : devis, factures, planning, paie et tableaux de bord.</p><div class="tools"><span class="tool"><img src="assets/tools/claude.svg" alt="" loading="lazy">Claude Code</span><span class="tool"><i class="ti ti-ia">✦</i>IA générative</span></div></div>
+        <div class="ap glass rv"><span class="ap-tag">Automatisation IA</span><h3>Carve Avocats</h3><p>Des devis et comptes rendus rédigés par IA, puis des contrats Word générés automatiquement.</p><div class="tools"><span class="tool"><img src="assets/tools/powerautomate.svg" alt="" loading="lazy">Power Automate</span><span class="tool"><img src="assets/tools/word.svg" alt="" loading="lazy">Word</span><span class="tool"><i class="ti ti-ia">✦</i>IA générative</span></div></div>
+      </div>
+      <div class="sub-head rv"><h3 class="sub-h">Mes <em>principes</em></h3></div>
+      <div class="collab prin">
+        <div class="glass rv"><span class="s-k">Outils</span><b>100 % Microsoft</b><p>Excel, Power Query, VBA : rien à installer, pas de licence en plus.</p></div>
+        <div class="glass rv"><span class="s-k">Maintenance</span><b>Pas de boîte noire</b><p>Chaque étape est lisible et documentée.</p></div>
+        <div class="glass rv"><span class="s-k">Autonomie</span><b>Vos équipes formées</b><p>Elles font vivre l'outil après mon départ.</p></div>
+        <div class="glass rv"><span class="s-k">Démarrage</span><b>Une maquette vite</b><p>Sur vos vrais fichiers, en quelques jours.</p></div>
+      </div>
       <div class="next-wrap"><button class="next" data-tab="offres">Ce que je fais pour vous →</button></div>
     </div>
 
@@ -859,7 +906,7 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
           <div class="tools"><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Excel</span><span class="tool"><img src="assets/tools/excel.svg" alt="" loading="lazy">Power Query</span><span class="tool"><img src="assets/tools/vba.svg" alt="" loading="lazy">VBA</span><span class="tool"><img src="assets/tools/powerautomate.svg" alt="" loading="lazy">Power Automate</span></div>
         </div>
         <div class="offer glass rv">
-          <h3>IA & applications</h3><p class="for">TPE, cabinets, services support</p>
+          <h3>Outils & applications</h3><p class="for">TPE, cabinets, services support</p>
           <ul class="bl"><li><b>Documents IA</b>Contrats et comptes rendus générés.</li><li><b>Workflows</b>Vos outils reliés entre eux.</li><li><b>Applications</b>Des outils de gestion sur mesure.</li></ul>
           <div class="tools"><span class="tool"><i class="ti ti-ia">✦</i>IA générative</span><span class="tool"><img src="assets/tools/claude.svg" alt="" loading="lazy">Claude Code</span><span class="tool"><img src="assets/tools/python.svg" alt="" loading="lazy">Python</span><span class="tool"><img src="assets/tools/n8n.svg" alt="" loading="lazy">n8n</span><span class="tool"><img src="assets/tools/make.svg" alt="" loading="lazy">Make</span></div>
         </div>
@@ -990,7 +1037,7 @@ addEventListener('scroll', onScroll, { passive: true }); addEventListener('resiz
 
 // deux espaces (Freelance Data & BI / Formation Excel) et deux onglets dans l'espace data
 const spaces = { data: document.getElementById('space-data'), formation: document.getElementById('space-formation') };
-const panels = { missions: document.getElementById('p-missions'), offres: document.getElementById('p-offres') };
+const panels = { missions: document.getElementById('p-missions'), offres: document.getElementById('p-offres'), outils: document.getElementById('p-outils') };
 let cur = { space: 'data', tab: 'missions' };
 function show(space, tab, scroll) {
   tab = tab || (space === cur.space ? cur.tab : 'missions');
@@ -1010,6 +1057,7 @@ document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click',
 function route() {
   const h = location.hash.slice(1);
   if (h === 'formation') show('formation', null, true);
+  else if (h === 'outils' || h === 'applications') show('data', 'outils', true);
   else if (h === 'offres' || h === 'realisations') show('data', 'offres', true);
   else if (h === 'missions' || h === 'avis' || h === 'data') show('data', 'missions', true);
 }
