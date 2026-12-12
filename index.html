@@ -340,7 +340,8 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
 .spaces-nav a:hover{color:var(--green)}
 .spaces-nav a.on{background:#fff;color:var(--green);box-shadow:0 4px 14px rgba(15,60,40,.12)}
 .l-short{display:none}
-.doors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;max-width:600px}
+.doors{display:grid;grid-template-columns:1fr 1.2fr;gap:12px;margin-top:20px;max-width:680px}
+.door .d-tx{min-width:0}
 .door{display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:20px;text-decoration:none;transition:transform .25s,box-shadow .25s}
 .door:hover{transform:translateY(-3px)}
 .door-data{background:linear-gradient(135deg,#22804F,#185C37);color:#fff;box-shadow:0 12px 28px rgba(24,92,55,.32),inset 0 1px 0 rgba(255,255,255,.25)}
@@ -506,6 +507,11 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
 .d-ic.duo img{width:22px;height:22px}
 @media (max-width:420px){.ph-legend{grid-template-columns:1fr 1fr}}
 
+.hero-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px}
+.hero-links .cv-link{margin-top:6px}
+.door-form .d-ic.duo img{width:22px;height:22px}
+@media(max-width:560px){.hero-links{justify-content:center;gap:22px}.hero-links .cv-link{margin-top:10px}}
+
 </style>
 </head>
 <body>
@@ -530,12 +536,16 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
         <p class="pitch">J'optimise vos process data, de l'audit à la formation.</p>
         <div class="creds"><span class="cred"><img src="assets/schools/efrei.svg" alt="EFREI"><span>Master Data & IA</span></span><span class="cred"><img src="assets/schools/inseec.png" alt="INSEEC"><span>Master Finance</span></span></div>
         <div class="doors">
-          <a class="door door-data" href="#missions" data-space="data">
+          <a class="door door-data" href="#missions" data-tab="missions">
             <span class="d-ic duo"><img src="assets/tools/excel.svg" alt=""><img src="assets/tools/powerbi.svg" alt=""></span>
-            <span class="d-tx"><b>Freelance Data & BI</b><small>Missions, offres, avis</small></span><i>→</i>
+            <span class="d-tx"><b>Mes missions</b><small>Clients et résultats</small></span><i>→</i>
+          </a>
+          <a class="door door-form" href="#offres" data-tab="offres">
+            <span class="d-ic duo"><img src="assets/tools/powerautomate.svg" alt=""><img src="assets/tools/claude.svg" alt=""></span>
+            <span class="d-tx"><b>Ce que je fais pour vous</b><small>Offres et méthode</small></span><i>→</i>
           </a>
         </div>
-        <a class="cv-link" href="assets/CV_Hakim_Ahamziou.pdf" download>⤓ Télécharger mon CV</a>
+        <p class="hero-links"><a class="cv-link" href="#avis" data-go="avis">★ Avis clients</a><a class="cv-link" href="assets/CV_Hakim_Ahamziou.pdf" download>⤓ Mon CV</a></p>
       </div>
       <div class="hero-vis">
         <div class="ring"><img src="assets/photo.png" alt="Portrait de Hakim Ahamziou"></div>
@@ -552,7 +562,6 @@ footer{color:#5B6472;font-size:13px;padding:6px 20px 30px;text-align:center}
 <section class="space" id="space-data" data-space-panel="data">
   <div class="wrap">
     <div class="space-head rv">
-      <p class="kicker">Freelance Data & BI</p>
       <div class="pills" role="tablist" aria-label="Freelance Data & BI">
         <button role="tab" data-tab="missions" aria-selected="true">Mes missions</button>
         <button role="tab" data-tab="offres" aria-selected="false">Ce que je fais pour vous</button>
@@ -953,11 +962,14 @@ function show(space, tab, scroll) {
 document.querySelectorAll('[data-space]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault(); show(a.dataset.space, a.dataset.space === 'data' ? 'missions' : null, true);
 }));
-document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => show('data', b.dataset.tab, true)));
+document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); show('data', b.dataset.tab, true); }));
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); goTo(a.dataset.go); }));
+function goTo(id) { show('data', 'missions', false); const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); history.replaceState(null, '', '#' + id); }
 function route() {
   const h = location.hash.slice(1);
   if (h === 'offres' || h === 'realisations') show('data', 'offres', true);
-  else if (h === 'missions' || h === 'avis' || h === 'data' || h === 'formation') show('data', 'missions', true);
+  else if (h === 'avis') goTo('avis');
+  else if (h === 'missions' || h === 'data' || h === 'formation') show('data', 'missions', true);
 }
 route(); onScroll();
 addEventListener("hashchange", route);
